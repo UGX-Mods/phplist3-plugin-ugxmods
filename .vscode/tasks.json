@@ -1,0 +1,25 @@
+{
+  // See https://go.microsoft.com/fwlink/?LinkId=733558
+  // for the documentation about the tasks.json format
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Copy Plugin",
+      "type": "shell",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always" },
+      "windows": {
+        "command": "xcopy",
+        "args": ["plugins\\*.php", "${config:task.phplist.plugin_dir}", "/Y"]
+      },
+      "linux": {
+        "command": "cp",
+        "args": ["plugins/*.php", "${config:task.phplist.plugin_dir}"]
+      },
+      "osx": {
+        "command": "cp",
+        "args": ["plugins/*.php", "${config:task.phplist.plugin_dir}"]
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+    "name": "ugxmods/phplist-plugin-ugxmods",
+    "type": "phplist-plugin",
+    "version": "1.0.0",
+    "authors": [
+        {
+            "name": "Alex Diller",
+            "email": "a.diller@dolphbit.de",
+            "role": "Maintainer",
+            "homepage": "https://alexander-diller.de"
+        }
+    ],
+    "description": "Plugin for UGX-Mods to add features, improvements, fixes and handle various limitations of phplist3.",
+    "keywords": [
+        "phplist",
+        "email",
+        "newsletter",
+        "manager",
+        "permission marketing",
+        "ugx",
+        "ugx-mods"
+    ],
+    "homepage": "https://www.phpList.org/",
+    "license": "MIT",
+    "support": {
+        "issues": "https://github.com/phpList/phpList3/issues",
+        "forum": "https://discuss.phplist.org/",
+        "wiki": "http://resources.phplist.com/",
+        "source": "https://github.com/phpList/phpList3"
+    },
+    "require": {
+        "php": ">=8.0"
+    }
+}
